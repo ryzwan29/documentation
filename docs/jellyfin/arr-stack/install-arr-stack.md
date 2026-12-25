@@ -261,7 +261,6 @@ Store the archive somewhere other than this server. Sonarr and Radarr also creat
 | `df` shows different filesystems | The library and `downloads` are separate mounts. Move `downloads` onto the library mount. |
 | Cannot reach a web interface | Check `docker compose ps`, then the firewall rules above. |
 
-See [Troubleshooting](./troubleshooting.md) for problems that appear after the stack is configured.
 
 ## What's next
 

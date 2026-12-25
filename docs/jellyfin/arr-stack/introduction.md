@@ -45,7 +45,7 @@ With the Arr stack:
 | **qBittorrent** | The download client that does the actual downloading and seeding. |
 | **Bazarr** | Downloads subtitles for the titles that Sonarr and Radarr manage. |
 
-Anime does not need a separate tool. Sonarr handles anime series and Radarr handles anime movies, with different settings (see [Anime and Seasons](./anime-setup.md)).
+Anime does not need a separate tool. Sonarr handles anime series and Radarr handles anime movies, with different settings.
 
 ## How a request becomes a file
 
@@ -117,5 +117,3 @@ The following pages build the stack step by step:
 3. [Sonarr and Radarr](./configure-sonarr-radarr.md): libraries, naming, and Jellyfin integration.
 4. [Seerr](./seerr.md): the request page and the public domain.
 5. [Subtitles with Bazarr](./bazarr-subtitles.md): automatic subtitles in your language.
-6. [Anime and Seasons](./anime-setup.md): anime settings, season mismatches, and importing an existing library.
-7. [Troubleshooting](./troubleshooting.md): common errors and fixes.
