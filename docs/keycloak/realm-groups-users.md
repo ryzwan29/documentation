@@ -75,8 +75,8 @@ Target structure:
 ![Group Tree](<img/Screenshot 2026-10-03 185617.png>)
 ```
 /family
-├── /family/admins        (admins of all services)
-├── /family/members       (regular users, standard access)
+├── /family-groups/admin        (admins of all services)
+├── /family-groups/user       (regular users, standard access)
 /apps
 ├── /apps/grafana-admin
 ├── /apps/grafana-viewer
@@ -96,7 +96,7 @@ The `/` is only the path notation. You never type it in a group name.
 2. Create `admin`, then repeat for `user`.
 3. Click the `apps` group, open **Child groups**, and create `grafana-admin`, `grafana-viewer`, and `immich-admin`.
 
-The paths are built automatically: `/family/admins`, `/family/members`, `/apps/grafana-admin`, and so on.
+The paths are built automatically: `/family-groups/admin`, `/family-groups/user`, `/apps/grafana-admin`, and so on.
 
 :::info
 A child group inherits the role mapping of its parent. If you assign a base role to `/family`, both `admins` and `members` get it.
@@ -152,11 +152,11 @@ Example for the admin account:
 
 | Group |
 | --- |
-| `/family/admins` |
+| `/family-groups/admins` |
 | `/apps/grafana-admin` |
 | `/apps/immich-admin` |
 
-A regular family member only joins `/family/members`, plus an `/apps/...` group if they need extra access to a specific application.
+A regular family member only joins `/family-groups/members`, plus an `/apps/...` group if they need extra access to a specific application.
 
 ### Verify
 

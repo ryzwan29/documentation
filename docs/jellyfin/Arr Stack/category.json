@@ -1,0 +1,8 @@
+{
+  "label": "Arr Stack",
+  "position": 4,
+  "link": {
+    "type": "generated-index",
+    "description": "Automate a Jellyfin library with qBittorrent, Prowlarr, Sonarr, Radarr, Seerr, and Bazarr."
+  }
+}
